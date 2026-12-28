@@ -1,0 +1,23 @@
+{
+  "name": "poolcheck",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 data/build.py",
+    "dev": "vite --host 127.0.0.1 --port 5310",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5311",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
