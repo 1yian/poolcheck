@@ -83,7 +83,7 @@ for (const [label, viewport, scheme, touch] of [
     await page.goto(`${base}/${path}/`, { waitUntil: "networkidle" });
     await shot(`6-${path}`);
     await fits(path);
-    say(`${label} ${path} carries the Riot notice`, await page.getByText("isn't endorsed by Riot Games").isVisible());
+    say(`${label} ${path} carries the Riot notice`, await page.getByText("is not endorsed by Riot Games").isVisible());
   }
   say(`${label} no console or network errors`, errors.length === 0, errors.join(" | ").slice(0, 300));
   await context.close();

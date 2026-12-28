@@ -6,7 +6,7 @@ Put the ten picks on the board and it compares the champions you already play: h
 
 Pro game records come from Leaguepedia, CC BY-SA 3.0. The counts derived from them in `public/data` carry the same license.
 
-Poolcheck isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+Poolcheck is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
 ## Run it
 
